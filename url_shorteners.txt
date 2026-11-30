@@ -189,6 +189,7 @@ postly.link
 profile.to
 qicute.com
 qlnk.net
+qr-codes.io
 qr.coffee
 qr.fm
 qrco.de

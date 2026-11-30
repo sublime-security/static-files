@@ -129,6 +129,7 @@ monday.com
 my-web.dev
 myninja.ai
 myportfolio.com
+myshopify.com
 netlify.app
 notion.site
 onepage.me

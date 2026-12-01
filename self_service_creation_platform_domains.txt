@@ -122,6 +122,7 @@ lighthouse.storage
 lovable.app
 lucid.app
 maze.co
+mintlify.site
 miricanvas.com
 mixpanel.com
 mockflow.com

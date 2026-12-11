@@ -35,6 +35,7 @@ blob.core.windows.net
 box.com
 buildin.ai
 bunkr.site
+bunnycdn.com
 canva.com
 catbox.moe
 cdn.discordapp.com

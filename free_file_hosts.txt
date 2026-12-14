@@ -57,6 +57,7 @@ dailyuploads.net
 datafilehost.com
 depositfiles.com
 digitaloceanspaces.com
+docdroid.net
 docs.google.com
 docs.zoom.us
 docsend.com

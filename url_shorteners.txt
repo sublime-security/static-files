@@ -143,6 +143,7 @@ linkbee.com
 linkbun.ch
 linkfollowservice.com
 linkify.ru
+linkinks.de
 linkly.link
 linksrtnr.com
 linkurl.pk
@@ -167,6 +168,7 @@ miniurl.com
 minurl.fr
 mjt.lu
 moourl.com
+myip.kr
 myqrcode.mobi
 myurl.in
 n9.cl
@@ -196,6 +198,7 @@ qr-codes.io
 qr.coffee
 qr.fm
 qrco.de
+qrcodes.pro
 qrkit.co
 qrsu.io
 qti.ai
@@ -262,6 +265,7 @@ starturl.com
 sturly.com
 su.pr
 surl.li
+sw.run
 t.co
 t.ly
 t2m.io
@@ -324,6 +328,7 @@ urlot.com
 urlpire.com
 urlr.me
 urls.fr
+urlvanish.com
 urlx.ie
 urlx.org
 urlz.fr

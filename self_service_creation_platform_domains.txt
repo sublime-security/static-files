@@ -52,6 +52,7 @@ bunny.run
 cal.com
 canny.io
 canva.com
+carrd.co
 cloudclusters.net
 cloudworkstations.dev
 coda.grammarly.com
@@ -60,6 +61,7 @@ cognito.com
 cognitoforms.com
 contact.kaktusapp.com
 copyfol.io
+craft.me
 createsend1.com
 creatium.site
 curipod.com
@@ -67,6 +69,7 @@ dash.formaloo.com
 doc.clickup.com
 document360.io
 doksly.com
+dubble.so
 dubsado.com
 durable.site
 easysend.app
@@ -104,6 +107,7 @@ go.fliplink.me
 gooey.ai
 heightsplatform.com
 heyflow.site
+heyzine.com
 icefactory.cl
 intakeq.com
 ipfs.dweb.link
@@ -122,6 +126,7 @@ lighthouse.storage
 lovable.app
 lucid.app
 maze.co
+mentimeter.com
 mintlify.site
 miricanvas.com
 mixpanel.com
@@ -143,6 +148,7 @@ paubox.com
 powerappsportals.com
 powr.io
 preview.webflow.com
+previewer.adalo.com
 proposify.com
 public.app.basecamp.com
 publuu.com
@@ -161,6 +167,7 @@ seesaw.me
 share.articulate.com
 sign.com
 sign.zoho.com
+simplebooklet.com
 sitesplaced.site
 slab.com
 sleekplan.app
@@ -198,6 +205,7 @@ workflowy.com
 wpdevcloud.com
 wpenginepowered.com
 wrike.com
+xtiles.app
 yayforms.link
 zapier.app
 zeabur.app

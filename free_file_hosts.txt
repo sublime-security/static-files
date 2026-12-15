@@ -109,8 +109,8 @@ html.cafe
 icedrive.net
 iceiy.com
 idrive.com
-ik.imagekit.io
 image2url.com
+imagekit.io
 indd.adobe.com
 ionoscloud.com
 issuu.com

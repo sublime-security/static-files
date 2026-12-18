@@ -3,6 +3,7 @@ acrobat.adobe.com
 addevent.com
 aidaform.com
 airtable.com
+amplify.app
 amplifyapp.com
 anygen.io
 api.docparser.com
